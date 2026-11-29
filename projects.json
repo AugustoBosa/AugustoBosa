@@ -1,0 +1,28 @@
+{
+  "owner": "AugustoBosa",
+  "linkedin": "https://www.linkedin.com/in/augusto-bosa/",
+  "stack": ["TypeScript", "Three.js", "React", "Vite", "Vitest", "Playwright"],
+  "projects": [
+    { "repo": "trebuchet", "kind": "sim",
+      "en": "Online trebuchet simulator: 14 types, 2D/3D physics, optimizer, structural checks",
+      "pt": "Simulador de trebuchet online: 14 tipos, física 2D/3D, otimizador e verificação estrutural" },
+    { "repo": "rodante", "kind": "fab",
+      "en": "Custom dog wheelchair, free: measurements → 3D model, bill of materials, cut list, STL",
+      "pt": "Cadeira de rodas para cachorro sob medida, grátis: medidas → modelo 3D, materiais, cortes e STL" },
+    { "repo": "rpg-block-builder", "kind": "fab",
+      "en": "3D-printable dungeon blocks and terrain for tabletop RPG, free STL",
+      "pt": "Blocos e terreno de masmorra para RPG de mesa em impressão 3D, STL grátis" },
+    { "repo": "scriptorium", "kind": "fab",
+      "en": "Single-stroke calligraphy for pen plotters and 3D printers: SVG and G-code",
+      "pt": "Caligrafia de traço único para pen plotter e impressora 3D: SVG e G-code" },
+    { "repo": "particle-life-sim", "kind": "sim",
+      "en": "Particle Life in 2D/3D: artificial life running in the browser",
+      "pt": "Particle Life em 2D/3D: vida artificial com partículas no navegador" },
+    { "repo": "jarmo", "kind": "game",
+      "en": "Jarmo & Jazir, a traditional Mongolian board game for two players",
+      "pt": "Jarmo e Jazir, jogo de tabuleiro tradicional mongol para 2 jogadores" },
+    { "repo": "balear", "kind": "fab",
+      "en": "Balearic sling: step-by-step braiding guide and cut calculator",
+      "pt": "Funda balear trançada: guia passo a passo e calculadora de corte" }
+  ]
+}
