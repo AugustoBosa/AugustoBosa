@@ -65,4 +65,4 @@ I build browser tools that turn physics and fabrication into something you can o
 
 <a href="https://www.linkedin.com/in/augusto-bosa/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="240"></picture></a>
 
-<p align="center"><sub>Updated automatically by GitHub Actions · 2026-12-04</sub></p>
+<p align="center"><sub>Updated automatically by GitHub Actions · 2026-12-05</sub></p>
