@@ -14,45 +14,45 @@ I build browser tools that turn physics and fabrication into something you can o
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
+<p>Jarmo &amp; Jazir, a traditional Mongolian board game for two players</p>
+<p><a href="https://augustobosa.github.io/jarmo/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Source</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
 <p>Single-stroke calligraphy for pen plotters and 3D printers: SVG and G-code</p>
 <p><a href="https://augustobosa.github.io/scriptorium/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Source</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/trebuchet/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trebuchet-dark.svg"><img src="assets/card-trebuchet-light.svg" alt="trebuchet" width="100%"></picture></a>
 <p>Online trebuchet simulator: 14 types, 2D/3D physics, optimizer, structural checks</p>
 <p><a href="https://augustobosa.github.io/trebuchet/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/trebuchet">Source</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/balear/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-balear-dark.svg"><img src="assets/card-balear-light.svg" alt="balear" width="100%"></picture></a>
 <p>Balearic sling: step-by-step braiding guide and cut calculator</p>
 <p><a href="https://augustobosa.github.io/balear/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/balear">Source</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/rpg-block-builder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rpg-block-builder-dark.svg"><img src="assets/card-rpg-block-builder-light.svg" alt="rpg-block-builder" width="100%"></picture></a>
 <p>3D-printable dungeon blocks and terrain for tabletop RPG, free STL</p>
 <p><a href="https://augustobosa.github.io/rpg-block-builder/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/rpg-block-builder">Source</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/rodante/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rodante-dark.svg"><img src="assets/card-rodante-light.svg" alt="rodante" width="100%"></picture></a>
 <p>Custom dog wheelchair, free: measurements → 3D model, bill of materials, cut list, STL</p>
 <p><a href="https://augustobosa.github.io/rodante/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/rodante">Source</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/particle-life-sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-particle-life-sim-dark.svg"><img src="assets/card-particle-life-sim-light.svg" alt="particle-life-sim" width="100%"></picture></a>
 <p>Particle Life in 2D/3D: artificial life running in the browser</p>
 <p><a href="https://augustobosa.github.io/particle-life-sim/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/particle-life-sim">Source</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
-<p>Jarmo &amp; Jazir, a traditional Mongolian board game for two players</p>
-<p><a href="https://augustobosa.github.io/jarmo/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Source</a></p>
 </td>
 </tr>
 </table>
@@ -65,4 +65,4 @@ I build browser tools that turn physics and fabrication into something you can o
 
 <a href="https://www.linkedin.com/in/augusto-bosa/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="240"></picture></a>
 
-<p align="center"><sub>Updated automatically by GitHub Actions · 2026-12-07</sub></p>
+<p align="center"><sub>Updated automatically by GitHub Actions · 2026-12-08</sub></p>

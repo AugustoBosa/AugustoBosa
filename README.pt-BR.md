@@ -14,45 +14,45 @@ Construo ferramentas de navegador que transformam física e fabricação em algo
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
+<p>Jarmo e Jazir, jogo de tabuleiro tradicional mongol para 2 jogadores</p>
+<p><a href="https://augustobosa.github.io/jarmo/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
 <p>Caligrafia de traço único para pen plotter e impressora 3D: SVG e G-code</p>
 <p><a href="https://augustobosa.github.io/scriptorium/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Código</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/trebuchet/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trebuchet-dark.svg"><img src="assets/card-trebuchet-light.svg" alt="trebuchet" width="100%"></picture></a>
 <p>Simulador de trebuchet online: 14 tipos, física 2D/3D, otimizador e verificação estrutural</p>
 <p><a href="https://augustobosa.github.io/trebuchet/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/trebuchet">Código</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/balear/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-balear-dark.svg"><img src="assets/card-balear-light.svg" alt="balear" width="100%"></picture></a>
 <p>Funda balear trançada: guia passo a passo e calculadora de corte</p>
 <p><a href="https://augustobosa.github.io/balear/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/balear">Código</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/rpg-block-builder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rpg-block-builder-dark.svg"><img src="assets/card-rpg-block-builder-light.svg" alt="rpg-block-builder" width="100%"></picture></a>
 <p>Blocos e terreno de masmorra para RPG de mesa em impressão 3D, STL grátis</p>
 <p><a href="https://augustobosa.github.io/rpg-block-builder/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/rpg-block-builder">Código</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/rodante/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rodante-dark.svg"><img src="assets/card-rodante-light.svg" alt="rodante" width="100%"></picture></a>
 <p>Cadeira de rodas para cachorro sob medida, grátis: medidas → modelo 3D, materiais, cortes e STL</p>
 <p><a href="https://augustobosa.github.io/rodante/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/rodante">Código</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/particle-life-sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-particle-life-sim-dark.svg"><img src="assets/card-particle-life-sim-light.svg" alt="particle-life-sim" width="100%"></picture></a>
 <p>Particle Life em 2D/3D: vida artificial com partículas no navegador</p>
 <p><a href="https://augustobosa.github.io/particle-life-sim/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/particle-life-sim">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
-<p>Jarmo e Jazir, jogo de tabuleiro tradicional mongol para 2 jogadores</p>
-<p><a href="https://augustobosa.github.io/jarmo/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Código</a></p>
 </td>
 </tr>
 </table>
@@ -65,4 +65,4 @@ Construo ferramentas de navegador que transformam física e fabricação em algo
 
 <a href="https://www.linkedin.com/in/augusto-bosa/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="240"></picture></a>
 
-<p align="center"><sub>Atualizado automaticamente pelo GitHub Actions · 2026-12-07</sub></p>
+<p align="center"><sub>Atualizado automaticamente pelo GitHub Actions · 2026-12-08</sub></p>
