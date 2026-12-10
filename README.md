@@ -14,16 +14,16 @@ I build browser tools that turn physics and fabrication into something you can o
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
-<p>Jarmo &amp; Jazir, a traditional Mongolian board game for two players</p>
-<p><a href="https://augustobosa.github.io/jarmo/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Source</a></p>
+<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
+<p>Single-stroke calligraphy for pen plotters and 3D printers: SVG and G-code</p>
+<p><a href="https://augustobosa.github.io/scriptorium/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Source</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
-<p>Single-stroke calligraphy for pen plotters and 3D printers: SVG and G-code</p>
-<p><a href="https://augustobosa.github.io/scriptorium/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Source</a></p>
+<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
+<p>Jarmo &amp; Jazir, a traditional Mongolian board game for two players</p>
+<p><a href="https://augustobosa.github.io/jarmo/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Source</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/trebuchet/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trebuchet-dark.svg"><img src="assets/card-trebuchet-light.svg" alt="trebuchet" width="100%"></picture></a>
@@ -65,4 +65,4 @@ I build browser tools that turn physics and fabrication into something you can o
 
 <a href="https://www.linkedin.com/in/augusto-bosa/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="240"></picture></a>
 
-<p align="center"><sub>Updated automatically by GitHub Actions · 2026-12-09</sub></p>
+<p align="center"><sub>Updated automatically by GitHub Actions · 2026-12-10</sub></p>

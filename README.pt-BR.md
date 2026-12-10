@@ -14,16 +14,16 @@ Construo ferramentas de navegador que transformam física e fabricação em algo
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
-<p>Jarmo e Jazir, jogo de tabuleiro tradicional mongol para 2 jogadores</p>
-<p><a href="https://augustobosa.github.io/jarmo/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Código</a></p>
+<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
+<p>Caligrafia de traço único para pen plotter e impressora 3D: SVG e G-code</p>
+<p><a href="https://augustobosa.github.io/scriptorium/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Código</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
-<p>Caligrafia de traço único para pen plotter e impressora 3D: SVG e G-code</p>
-<p><a href="https://augustobosa.github.io/scriptorium/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Código</a></p>
+<a href="https://augustobosa.github.io/jarmo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarmo-dark.svg"><img src="assets/card-jarmo-light.svg" alt="jarmo" width="100%"></picture></a>
+<p>Jarmo e Jazir, jogo de tabuleiro tradicional mongol para 2 jogadores</p>
+<p><a href="https://augustobosa.github.io/jarmo/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Código</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://augustobosa.github.io/trebuchet/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trebuchet-dark.svg"><img src="assets/card-trebuchet-light.svg" alt="trebuchet" width="100%"></picture></a>
@@ -65,4 +65,4 @@ Construo ferramentas de navegador que transformam física e fabricação em algo
 
 <a href="https://www.linkedin.com/in/augusto-bosa/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="240"></picture></a>
 
-<p align="center"><sub>Atualizado automaticamente pelo GitHub Actions · 2026-12-09</sub></p>
+<p align="center"><sub>Atualizado automaticamente pelo GitHub Actions · 2026-12-10</sub></p>
