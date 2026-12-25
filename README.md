@@ -26,21 +26,9 @@ I build browser tools that turn physics and fabrication into something you can o
 <p><a href="https://augustobosa.github.io/balear/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/balear">Source</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://augustobosa.github.io/rodante/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rodante-dark.svg"><img src="assets/card-rodante-light.svg" alt="rodante" width="100%"></picture></a>
-<p>Custom dog wheelchair, free: measurements → 3D model, bill of materials, cut list, STL</p>
-<p><a href="https://augustobosa.github.io/rodante/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/rodante">Source</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://augustobosa.github.io/particle-life-sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-particle-life-sim-dark.svg"><img src="assets/card-particle-life-sim-light.svg" alt="particle-life-sim" width="100%"></picture></a>
-<p>Particle Life in 2D/3D: artificial life running in the browser</p>
-<p><a href="https://augustobosa.github.io/particle-life-sim/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/particle-life-sim">Source</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
-<p>Single-stroke calligraphy for pen plotters and 3D printers: SVG and G-code</p>
-<p><a href="https://augustobosa.github.io/scriptorium/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Source</a></p>
+<a href="https://augustobosa.github.io/rpg-block-builder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rpg-block-builder-dark.svg"><img src="assets/card-rpg-block-builder-light.svg" alt="rpg-block-builder" width="100%"></picture></a>
+<p>3D-printable dungeon blocks and terrain for tabletop RPG, free STL</p>
+<p><a href="https://augustobosa.github.io/rpg-block-builder/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/rpg-block-builder">Source</a></p>
 </td>
 </tr>
 <tr>
@@ -50,10 +38,42 @@ I build browser tools that turn physics and fabrication into something you can o
 <p><a href="https://augustobosa.github.io/jarmo/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Source</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://augustobosa.github.io/rpg-block-builder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rpg-block-builder-dark.svg"><img src="assets/card-rpg-block-builder-light.svg" alt="rpg-block-builder" width="100%"></picture></a>
-<p>3D-printable dungeon blocks and terrain for tabletop RPG, free STL</p>
-<p><a href="https://augustobosa.github.io/rpg-block-builder/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/rpg-block-builder">Source</a></p>
+<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
+<p>Single-stroke calligraphy for pen plotters and 3D printers: SVG and G-code</p>
+<p><a href="https://augustobosa.github.io/scriptorium/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Source</a></p>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/ant_sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ant_sim-dark.svg"><img src="assets/card-ant_sim-light.svg" alt="ant_sim" width="100%"></picture></a>
+<p>Ant colony simulator: pheromone trails, competing colonies, ready-made maps</p>
+<p><a href="https://augustobosa.github.io/ant_sim/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/ant_sim">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/particle-life-sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-particle-life-sim-dark.svg"><img src="assets/card-particle-life-sim-light.svg" alt="particle-life-sim" width="100%"></picture></a>
+<p>Particle Life in 2D/3D: artificial life running in the browser</p>
+<p><a href="https://augustobosa.github.io/particle-life-sim/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/particle-life-sim">Source</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/boids/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-boids-dark.svg"><img src="assets/card-boids-light.svg" alt="boids" width="100%"></picture></a>
+<p>Boids in 2D/3D: schools of fish and flocks of birds, up to a million on the GPU</p>
+<p><a href="https://augustobosa.github.io/boids/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/boids">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/rodante/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rodante-dark.svg"><img src="assets/card-rodante-light.svg" alt="rodante" width="100%"></picture></a>
+<p>Custom dog wheelchair, free: measurements → 3D model, bill of materials, cut list, STL</p>
+<p><a href="https://augustobosa.github.io/rodante/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/rodante">Source</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/shorthand/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shorthand-dark.svg"><img src="assets/card-shorthand-light.svg" alt="shorthand" width="100%"></picture></a>
+<p>Learn Gregg shorthand in Portuguese, with short lessons in the browser</p>
+<p><a href="https://augustobosa.github.io/shorthand/"><b>Open demo</b></a> · <a href="https://github.com/AugustoBosa/shorthand">Source</a></p>
+</td>
+<td></td>
 </tr>
 </table>
 

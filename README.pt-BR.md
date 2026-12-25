@@ -26,21 +26,9 @@ Construo ferramentas de navegador que transformam física e fabricação em algo
 <p><a href="https://augustobosa.github.io/balear/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/balear">Código</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://augustobosa.github.io/rodante/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rodante-dark.svg"><img src="assets/card-rodante-light.svg" alt="rodante" width="100%"></picture></a>
-<p>Cadeira de rodas para cachorro sob medida, grátis: medidas → modelo 3D, materiais, cortes e STL</p>
-<p><a href="https://augustobosa.github.io/rodante/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/rodante">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://augustobosa.github.io/particle-life-sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-particle-life-sim-dark.svg"><img src="assets/card-particle-life-sim-light.svg" alt="particle-life-sim" width="100%"></picture></a>
-<p>Particle Life em 2D/3D: vida artificial com partículas no navegador</p>
-<p><a href="https://augustobosa.github.io/particle-life-sim/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/particle-life-sim">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
-<p>Caligrafia de traço único para pen plotter e impressora 3D: SVG e G-code</p>
-<p><a href="https://augustobosa.github.io/scriptorium/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Código</a></p>
+<a href="https://augustobosa.github.io/rpg-block-builder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rpg-block-builder-dark.svg"><img src="assets/card-rpg-block-builder-light.svg" alt="rpg-block-builder" width="100%"></picture></a>
+<p>Blocos e terreno de masmorra para RPG de mesa em impressão 3D, STL grátis</p>
+<p><a href="https://augustobosa.github.io/rpg-block-builder/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/rpg-block-builder">Código</a></p>
 </td>
 </tr>
 <tr>
@@ -50,10 +38,42 @@ Construo ferramentas de navegador que transformam física e fabricação em algo
 <p><a href="https://augustobosa.github.io/jarmo/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/jarmo">Código</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://augustobosa.github.io/rpg-block-builder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rpg-block-builder-dark.svg"><img src="assets/card-rpg-block-builder-light.svg" alt="rpg-block-builder" width="100%"></picture></a>
-<p>Blocos e terreno de masmorra para RPG de mesa em impressão 3D, STL grátis</p>
-<p><a href="https://augustobosa.github.io/rpg-block-builder/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/rpg-block-builder">Código</a></p>
+<a href="https://augustobosa.github.io/scriptorium/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scriptorium-dark.svg"><img src="assets/card-scriptorium-light.svg" alt="scriptorium" width="100%"></picture></a>
+<p>Caligrafia de traço único para pen plotter e impressora 3D: SVG e G-code</p>
+<p><a href="https://augustobosa.github.io/scriptorium/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/scriptorium">Código</a></p>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/ant_sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ant_sim-dark.svg"><img src="assets/card-ant_sim-light.svg" alt="ant_sim" width="100%"></picture></a>
+<p>Simulador de colônia de formigas: trilhas de feromônio, colônias rivais, mapas prontos</p>
+<p><a href="https://augustobosa.github.io/ant_sim/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/ant_sim">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/particle-life-sim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-particle-life-sim-dark.svg"><img src="assets/card-particle-life-sim-light.svg" alt="particle-life-sim" width="100%"></picture></a>
+<p>Particle Life em 2D/3D: vida artificial com partículas no navegador</p>
+<p><a href="https://augustobosa.github.io/particle-life-sim/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/particle-life-sim">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/boids/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-boids-dark.svg"><img src="assets/card-boids-light.svg" alt="boids" width="100%"></picture></a>
+<p>Boids em 2D/3D: cardumes e revoadas, até um milhão na GPU</p>
+<p><a href="https://augustobosa.github.io/boids/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/boids">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/rodante/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rodante-dark.svg"><img src="assets/card-rodante-light.svg" alt="rodante" width="100%"></picture></a>
+<p>Cadeira de rodas para cachorro sob medida, grátis: medidas → modelo 3D, materiais, cortes e STL</p>
+<p><a href="https://augustobosa.github.io/rodante/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/rodante">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://augustobosa.github.io/shorthand/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shorthand-dark.svg"><img src="assets/card-shorthand-light.svg" alt="shorthand" width="100%"></picture></a>
+<p>Aprenda taquigrafia Gregg em português, em lições curtas no navegador</p>
+<p><a href="https://augustobosa.github.io/shorthand/"><b>Abrir demo</b></a> · <a href="https://github.com/AugustoBosa/shorthand">Código</a></p>
+</td>
+<td></td>
 </tr>
 </table>
 
