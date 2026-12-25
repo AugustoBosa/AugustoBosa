@@ -55,6 +55,9 @@ function glyph(id, c, a) {
       .map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${i % 3 ? 3 : 4}" ${i % 4 === 0 ? `fill="${a}"` : s}/>`).join(""),
     jarmo: `<path ${s} d="M8 8h44v44H8zM8 30h44M30 8v44M8 8l44 44M52 8L8 52"/><circle cx="30" cy="30" r="4" fill="${a}"/><circle cx="8" cy="30" r="4" fill="${c}"/>`,
     balear: `<path ${s} d="M4 10c10 12 16 20 22 32M56 10c-10 12-16 20-22 32"/><ellipse cx="30" cy="46" rx="9" ry="6" ${s}/><circle cx="30" cy="45" r="2.5" fill="${a}"/>`,
+    boids: [[14,16],[28,22],[42,28],[18,32],[32,40],[22,48]].map(([x, y]) => `<path ${s} d="M${x - 6} ${y - 6}l14 6-14 6 4-6z"/>`).join(""),
+    ant_sim: `<path ${s} stroke-dasharray="1 6" d="M6 50c10-30 24 8 34-14s8-22 14-26"/><ellipse cx="24" cy="34" rx="4" ry="3" ${s}/><ellipse cx="32" cy="34" rx="3" ry="3" ${s}/><ellipse cx="40" cy="34" rx="5" ry="4" ${s}/><circle cx="54" cy="10" r="4" fill="${a}"/>`,
+    shorthand: `<path ${s} d="M8 44c6-18 20-20 20-10s-14 8-8-4M26 40q14-16 28-18M8 54h44"/>`,
   }[id] ?? "";
 }
 
